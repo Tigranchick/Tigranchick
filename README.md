@@ -48,13 +48,13 @@ I build full-stack product systems where backend correctness, operational discip
 Updated automatically from GitHub contribution data.
 
 <!-- telemetry:start -->
-GitHub activity snapshot · `2026-12-05`
+GitHub activity snapshot · `2026-12-06`
 
 | Window | Contributions | Active days | Peak day |
 | --- | ---: | ---: | --- |
 | Last 7 days | 218 | 6 | 69 (2026-12-02) |
-| Last 30 days | 1,750 | 28 | 186 (2026-11-23) |
-| Last 12 months | 10,617 | 314 | 205 (2026-10-09) |
+| Last 30 days | 1,642 | 27 | 186 (2026-11-23) |
+| Last 12 months | 10,609 | 312 | 205 (2026-10-09) |
 <!-- telemetry:end -->
 
 <!--
